@@ -16,6 +16,7 @@ template_state:
     - ".github/workflows/jruby.yml"
     - ".github/workflows/locked_deps.yml"
     - ".github/workflows/opencollective.yml"
+    - ".github/workflows/platforms.yml"
     - ".github/workflows/ruby-3.1.yml"
     - ".github/workflows/ruby-3.2.yml"
     - ".github/workflows/ruby-3.3.yml"
@@ -27,9 +28,17 @@ template_state:
     - ".github/workflows/unlocked_deps.yml"
     - ".simplecov"
     - ".structuredmerge/kettle-jem.yml"
+    - AGENTS.md
     - Appraisals
+    - CODE_OF_CONDUCT.md
+    - CONTRIBUTING.md
+    - FUNDING.md
     - Gemfile
+    - LICENSE.md
+    - README.md
+    - RUBOCOP.md
     - Rakefile
+    - SECURITY.md
     - bin/kettle-rebase
     - debug_logging.gemspec
     - gemfiles/modular/changelog.gemfile
