@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [4.1.8] - 2026-12-05
+
+- TAG: [v4.1.8][4.1.8t]
+- COVERAGE: 97.46% -- 730/749 lines in 28 files
+- BRANCH COVERAGE: 86.34% -- 177/205 branches in 28 files
+- 21.99% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 52 project files since the last release:
   - code and tests (2)
   - configuration (1)
@@ -48,17 +65,11 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
   guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [4.1.7] - 2026-11-15
 
@@ -557,7 +568,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Initial release
 
-[Unreleased]: https://github.com/galtzo-floss/debug_logging/compare/v4.1.7...HEAD
+[Unreleased]: https://github.com/galtzo-floss/debug_logging/compare/v4.1.8...HEAD
+[4.1.8]: https://github.com/galtzo-floss/debug_logging/compare/v4.1.7...v4.1.8
+[4.1.8t]: https://github.com/galtzo-floss/debug_logging/releases/tag/v4.1.8
 [4.1.7]: https://github.com/galtzo-floss/debug_logging/compare/v4.1.6...v4.1.7
 [4.1.7t]: https://github.com/galtzo-floss/debug_logging/releases/tag/v4.1.7
 [4.1.6]: https://github.com/galtzo-floss/debug_logging/compare/v4.1.5...v4.1.6
