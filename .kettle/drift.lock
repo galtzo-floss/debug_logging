@@ -1,13 +1,4 @@
 {
-  "- [kc] kettle-jem/prepare: updated 8 project files:\n- dependencies (8)": [
-    {
-      "file": "CHANGELOG.md",
-      "lines": [
-        66,
-        130
-      ]
-    }
-  ],
   "config: .licenserc.yaml\nmode: \"check\"": [
     {
       "file": ".github/workflows/license-eye.yml",
